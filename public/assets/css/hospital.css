@@ -1,0 +1,113 @@
+/* Ajustes del Sistema de RRHH sobre la plantilla Nice Admin (dist/css/style.min.css). */
+:root {
+    --hosp-primario: #1e6fd9;
+    --hosp-verde: #2a9d5c;
+    --hosp-texto: #3e5569;
+    --hosp-suave: #f4f7fb;
+}
+
+[v-cloak] { display: none !important; }
+
+/* ---------- Marca / logo ---------- */
+.topbar .top-navbar .navbar-header { border-right: 1px solid #e9ecef; }
+.topbar .navbar-brand { padding: 0 12px; }
+.topbar .navbar-brand .logo { display: flex; align-items: center; gap: 10px; line-height: 1; text-decoration: none; }
+.marca-escudo {
+    width: 46px; height: 46px; flex: 0 0 46px;
+    border-radius: 50%; background: #fff;
+    border: 2px solid #e3ebf6; box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+    display: flex; align-items: center; justify-content: center; overflow: hidden;
+}
+.marca-escudo img { width: 40px; height: 40px; object-fit: contain; }
+.marca-texto { display: flex; flex-direction: column; color: var(--hosp-texto); }
+.marca-texto strong { font-size: 15px; font-weight: 700; letter-spacing: .2px; color: #1d3557; }
+.marca-texto small { font-size: 11px; text-transform: uppercase; letter-spacing: .8px; color: #8a98a8; margin-top: 3px; }
+#main-wrapper[data-sidebartype=mini-sidebar] .marca-texto { display: none; }
+
+/* ---------- Barra superior: usuario ---------- */
+.usuario-avatar {
+    width: 38px; height: 38px; border-radius: 50%;
+    background: var(--hosp-primario); color: #fff; font-weight: 600; font-size: 15px;
+    display: inline-flex; align-items: center; justify-content: center;
+}
+.usuario-avatar.grande { width: 52px; height: 52px; font-size: 20px; background: rgba(255, 255, 255, .2); }
+.usuario-rol { font-size: 12px; opacity: .85; }
+
+/* ---------- Menú lateral ---------- */
+.sidebar-nav .nav-small-cap {
+    font-size: 11px; letter-spacing: 1px; text-transform: uppercase;
+    color: rgba(255, 255, 255, .45); padding: 18px 20px 6px;
+}
+.sidebar-nav ul .sidebar-item .sidebar-link.active,
+.sidebar-nav ul .sidebar-item.selected > .sidebar-link { background: rgba(255, 255, 255, .08); color: #fff; opacity: 1; }
+.sidebar-nav ul .sidebar-item .sidebar-link.active { border-left: 3px solid #4fc3f7; }
+
+/* ---------- Cabecera de página ---------- */
+.page-breadcrumb { padding: 22px 25px 6px; }
+.page-breadcrumb .page-title { font-weight: 600; margin-bottom: 2px; }
+.page-breadcrumb .breadcrumb { background: none; padding: 0; margin: 0; font-size: 13px; }
+
+/* ---------- Tarjetas y tablas ---------- */
+.card { border: 0; border-radius: 8px; box-shadow: 0 1px 4px rgba(16, 24, 40, .06); }
+.card-titulo { font-size: 15px; font-weight: 600; color: #1d3557; margin: 0; }
+.barra-herramientas { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.barra-herramientas .buscador { position: relative; min-width: 240px; flex: 1 1 260px; max-width: 380px; }
+.barra-herramientas .buscador i { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); color: #99abb4; }
+.barra-herramientas .buscador input { padding-left: 34px; }
+.tabla-hospital thead th { background: var(--hosp-suave); border-bottom: 1px solid #e3ebf6; font-size: 12px; text-transform: uppercase; letter-spacing: .4px; color: #6c7a89; white-space: nowrap; }
+.tabla-hospital td { vertical-align: middle; }
+.tabla-hospital .acciones { white-space: nowrap; text-align: right; width: 1%; }
+.btn-icono { width: 32px; height: 32px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
+
+/* ---------- Formularios ---------- */
+.seccion-form { border: 1px solid #e9eef5; border-radius: 8px; padding: 18px 20px 6px; margin-bottom: 18px; background: #fff; }
+.seccion-form > h6 { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: var(--hosp-primario); margin: 0 0 14px; }
+.seccion-form > h6 i { margin-right: 6px; }
+label.requerido::after { content: " *"; color: #e74c3c; }
+.form-control.is-invalid, .custom-select.is-invalid { border-color: #e74c3c; }
+.opciones-radio { display: flex; gap: 18px; padding-top: 6px; flex-wrap: wrap; }
+.acciones-form { display: flex; justify-content: flex-end; gap: 10px; border-top: 1px solid #eef2f7; padding-top: 16px; }
+
+/* ---------- Modal Vue ---------- */
+.hospital-modal { background: rgba(15, 23, 42, .45); overflow-y: auto; }
+.hospital-modal .modal-content { border: 0; border-radius: 10px; box-shadow: 0 20px 50px rgba(0, 0, 0, .25); }
+.modal-fade-enter-active, .modal-fade-leave-active { transition: opacity .15s; }
+.modal-fade-enter, .modal-fade-leave-to { opacity: 0; }
+
+/* ---------- Inicio ---------- */
+.bienvenida {
+    border-radius: 10px; color: #fff; padding: 34px 32px; margin-bottom: 20px;
+    background: linear-gradient(90deg, rgba(18, 52, 99, .92), rgba(30, 111, 217, .65)), url('../images/img3.jpg') center / cover;
+}
+.bienvenida h2 { color: #fff; font-weight: 600; margin-bottom: 4px; }
+.tarjeta-dato { display: flex; align-items: center; gap: 16px; padding: 20px; }
+.tarjeta-dato .icono { width: 52px; height: 52px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 26px; }
+.tarjeta-dato .valor { font-size: 26px; font-weight: 700; line-height: 1; color: #1d3557; }
+.tarjeta-dato .etiqueta { font-size: 13px; color: #8a98a8; margin-top: 4px; }
+
+/* ---------- Ficha de trabajador (turnos) ---------- */
+.ficha dt { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: #8a98a8; font-weight: 600; }
+.ficha dd { margin-bottom: 12px; color: #1d3557; }
+.badge-turno { min-width: 38px; }
+
+/* ---------- Login ---------- */
+.login-fondo {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px;
+    background: linear-gradient(rgba(10, 30, 60, .55), rgba(10, 30, 60, .55)), url('../images/big/auth-bg.jpg') center / cover no-repeat;
+}
+.login-caja { width: 100%; max-width: 400px; background: #fff; border-radius: 12px; padding: 34px 32px 28px; box-shadow: 0 20px 50px rgba(0, 0, 0, .35); }
+.login-caja .marca-escudo { width: 96px; height: 96px; margin: 0 auto 14px; border-width: 3px; }
+.login-caja .marca-escudo img { width: 84px; height: 84px; }
+.login-caja h1 { font-size: 19px; font-weight: 700; color: #1d3557; margin: 0; }
+.login-caja .subtitulo { font-size: 13px; color: #8a98a8; margin-bottom: 24px; }
+.footer { background: transparent; color: #8a98a8; font-size: 13px; }
+
+/* .card de Bootstrap es flex en columna: las tarjetas de datos van en fila. */
+.card.tarjeta-dato { flex-direction: row; }
+.card.tarjeta-dato:hover { box-shadow: 0 4px 14px rgba(16, 24, 40, .12); }
+.row > [class*=col-] > .card.tarjeta-dato { height: calc(100% - 20px); }
+
+/* Calendario de turnos */
+.fc-event, .fc-event .fc-title, .fc-event .fc-time { color: #fff; font-weight: 500; }
+.fc-event { padding: 2px 4px; cursor: pointer; }
+.fc-day:hover { background: #f4f7fb; cursor: pointer; }
